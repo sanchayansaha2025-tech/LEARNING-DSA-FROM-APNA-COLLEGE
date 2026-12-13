@@ -6,5 +6,7 @@ int main(){
     cout << (a|b)<< endl; //Bitwise OR
     cout << (a&b)<< endl; //Bitwise AND
     cout << (a^b)<< endl; //Bitwise XOR
+    cout << (a>>b)<< endl;//Bitwise Right Shift
+     cout << (a<<b)<< endl;//Bitwise Left Shift
     return 0;
 }
